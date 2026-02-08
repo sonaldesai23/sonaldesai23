@@ -1,33 +1,41 @@
-# Hi, I'm Sonal Desai! 👋  
+👋 Hi, I’m Sonal Desai
 
-**🎓 Student | 💻 Tech Enthusiast | 📚 Lifelong Learner**  
+I’m an Artificial Intelligence & Machine Learning undergraduate with a strong focus on **data analytics and applied machine learning**. I work on real-world datasets to extract insights, build analytical solutions, and develop ML models that support **practical, business-oriented decision-making**.
 
-Passionate about coding, problem-solving, and exploring new technologies.  
-Currently learning **AI & ML** and building cool projects! 🚀  
-
----
-
-## ⚡ Skills & Technologies  
-
-- **Languages:** Python, C++, C  
-- **Web Development:** HTML 
-- **Databases:** MySQL 
-- **Version Control:** Git & GitHub  
+My experience spans **data analysis, KPI-driven reporting, machine learning pipelines, computer vision models, and NLP fundamentals**, with hands-on exposure across the full lifecycle — from data cleaning and exploration to modeling, evaluation, and reporting.
 
 ---
 
-## 📚 Currently Learning  
-
-- Data Structures & Algorithms 🏗️  
-- Machine Learning & AI 🤖  
-- Full-Stack Web Development 🌐  
+🔍 What I work on
+- Data analysis and KPI reporting using SQL and Power BI  
+- Machine learning models for classification and prediction  
+- Business dashboards that translate data into actionable insights  
+- Applied projects in computer vision and NLP  
 
 ---
 
-## 📬 Connect with Me  
+📌 Selected Projects
+- **S24H Roadside Assistance Analytics**  
+  Built SQL-powered Power BI dashboards to monitor service efficiency, turnaround time, and operational KPIs, improving reporting performance and decision visibility.
 
-[![GitHub] ( https://github.com/sonaldesai23 )]
-[![LinkedIn] ( https://www.linkedin.com/in/sonal-desai ) ]
-📧 Email: desaisonal2310@gmail.com 
+- **Casting Defect Detection (Computer Vision)**  
+  Developed a CNN-based image classification system using transfer learning to identify defective vs non-defective industrial castings.
 
-⭐ **Let's build something amazing together!** 🚀  
+- **HealthMate (Ongoing)**  
+  Working on a retrieval-augmented medical assistant that converts clinical conversations into structured records with a focus on privacy and accurate information retrieval.
+
+---
+
+🛠 Tools I frequently use
+Python • SQL • Power BI • Pandas • NumPy • Scikit-learn • TensorFlow • Git/GitHub
+
+---
+
+🎯 Currently
+- Final-year AIML student graduating in 2026  
+- Actively seeking **full-time Data Analyst/ Data Scientist / AIML / Machine Learning roles**  
+- Open to entry-level and fresher opportunities
+
+📫 Let’s connect  
+LinkedIn: https://www.linkedin.com/in/sonal-desai-b80759289  
+Email: desaisonal2310@gmail.com
