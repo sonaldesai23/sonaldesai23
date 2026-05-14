@@ -15,15 +15,25 @@ My experience spans **data analysis, KPI-driven reporting, machine learning pipe
 ---
 
 📌 Selected Projects
-- **S24H Roadside Assistance Analytics**  
-  Built SQL-powered Power BI dashboards to monitor service efficiency, turnaround time, and operational KPIs, improving reporting performance and decision visibility.
+### S24H Roadside Assistance Analytics
+Built SQL-powered Power BI dashboards to analyze service efficiency, turnaround time, and operational KPIs. Designed interactive reports to improve operational visibility, performance tracking, and data-driven decision-making.
 
-- **Casting Defect Detection (Computer Vision)**  
-  Developed a CNN-based image classification system using transfer learning to identify defective vs non-defective industrial castings.
+**Technologies:** SQL, Power BI, Excel
 
-- **HealthMate (Ongoing)**  
-  Working on a retrieval-augmented medical assistant that converts clinical conversations into structured records with a focus on privacy and accurate information retrieval.
+### Casting Defect Detection (Computer Vision)
+Developed a CNN-based image classification system using transfer learning to identify defective and non-defective industrial castings. Applied deep learning and computer vision techniques to improve defect detection accuracy and automate quality inspection.
 
+**Technologies:** Python, TensorFlow, Keras, CNN, Xception, Computer Vision
+
+### HealthMate – AI-Powered Healthcare Chatbot
+Developed an AI-powered medical triage and symptom analysis system using LLMs, Retrieval-Augmented Generation (RAG), FAISS, and machine learning. Implemented a structured doctor-like questioning workflow for symptom assessment, risk prioritization, emergency red-flag detection, and automated clinical report generation while focusing on safe, evidence-based guidance.
+
+**Technologies:** Python, FastAPI, React, RAG, FAISS, Groq API, Gemini API, XGBoost, Sentence Transformers
+
+### HR Data Analytics Dashboard
+Built an HR analytics solution using Power BI and SQL to analyze employee attrition, workforce demographics, performance trends, and key workforce metrics. Designed interactive dashboards for data-driven workforce planning and business insights.
+
+**Technologies:** Power BI, SQL, Excel
 ---
 
 🛠 Tools I frequently use
