@@ -1,51 +1,87 @@
-👋 Hi, I’m Sonal Desai
 
-I’m an Artificial Intelligence & Machine Learning undergraduate with a strong focus on **data analytics and applied machine learning**. I work on real-world datasets to extract insights, build analytical solutions, and develop ML models that support **practical, business-oriented decision-making**.
+# 👋 Hi, I'm Sonal Desai
 
-My experience spans **data analysis, KPI-driven reporting, machine learning pipelines, computer vision models, and NLP fundamentals**, with hands-on exposure across the full lifecycle — from data cleaning and exploration to modeling, evaluation, and reporting.
+I'm an **Artificial Intelligence & Machine Learning graduate (2026)** with an interest in **Java Development, Backend Engineering, Data Analytics, and Applied Machine Learning**.
 
----
+I enjoy developing backend applications, designing database-driven systems, analyzing real-world datasets, and building intelligent solutions to solve practical problems.
 
-🔍 What I work on
-- Data analysis and KPI reporting using SQL and Power BI  
-- Machine learning models for classification and prediction  
-- Business dashboards that translate data into actionable insights  
-- Applied projects in computer vision and NLP  
+My technical experience includes Java application development, SQL, database management, machine learning, and business intelligence.
 
 ---
 
-📌 Selected Projects
-### S24H Roadside Assistance Analytics
-Built SQL-powered Power BI dashboards to analyze service efficiency, turnaround time, and operational KPIs. Designed interactive reports to improve operational visibility, performance tracking, and data-driven decision-making.
+## 💻 What I Work On
 
-**Technologies:** SQL, Power BI, Excel
-
-### Casting Defect Detection (Computer Vision)
-Developed a CNN-based image classification system using transfer learning to identify defective and non-defective industrial castings. Applied deep learning and computer vision techniques to improve defect detection accuracy and automate quality inspection.
-
-**Technologies:** Python, TensorFlow, Keras, CNN, Xception, Computer Vision
-
-### HealthMate – AI-Powered Healthcare Chatbot
-Developed an AI-powered medical triage and symptom analysis system using LLMs, Retrieval-Augmented Generation (RAG), FAISS, and machine learning. Implemented a structured doctor-like questioning workflow for symptom assessment, risk prioritization, emergency red-flag detection, and automated clinical report generation while focusing on safe, evidence-based guidance.
-
-**Technologies:** Python, FastAPI, React, RAG, FAISS, Groq API, Gemini API, XGBoost, Sentence Transformers
-
-### HR Data Analytics Dashboard
-Built an HR analytics solution using Power BI and SQL to analyze employee attrition, workforce demographics, performance trends, and key workforce metrics. Designed interactive dashboards for data-driven workforce planning and business insights.
-
-**Technologies:** Power BI, SQL, Excel
----
-
-🛠 Tools I frequently use
-Python • SQL • Power BI • Pandas • NumPy • Scikit-learn • TensorFlow • Git/GitHub
+- Java development and backend application development
+- REST API development and database integration
+- Database management using MySQL and Oracle SQL
+- Data analytics, KPI reporting, and business dashboards
+- Machine learning and computer vision applications
+- Generative AI, LLMs, and RAG-based applications
 
 ---
 
-🎯 Currently
-- Final-year AIML student graduating in 2026  
-- Actively seeking **full-time Data Analyst/ Data Scientist / AIML / Machine Learning roles**  
-- Open to entry-level and fresher opportunities
+## 🚀 Featured Projects
 
-📫 Let’s connect  
-LinkedIn: https://www.linkedin.com/in/sonal-desai-b80759289  
-Email: desaisonal2310@gmail.com
+### 1. E-Commerce Backend Management System
+
+**Java 17 | Spring Boot 3.x | Hibernate | MySQL | REST APIs**
+
+- Developed a RESTful backend application using Spring Boot to manage product catalogues, shopping cart operations, and order processing.
+- Designed and implemented REST APIs with CRUD functionality for product management, cart operations, and order lifecycle management.
+- Integrated MySQL using Hibernate and Spring Data JPA for database operations and entity relationship management.
+- Implemented business logic for stock validation, cart checkout, automatic inventory updates, order tracking, and centralized exception handling.
+
+### 2. HealthMate – AI-Powered Healthcare Chatbot (Final Year Project)
+
+**Python | FastAPI | React | RAG | FAISS | LLMs | Machine Learning**
+
+- Developed an AI-powered healthcare chatbot for symptom assessment, preliminary medical triage, and personalized healthcare guidance.
+- Integrated Retrieval-Augmented Generation (RAG), FAISS vector search, and LLM APIs to generate context-aware responses.
+- Implemented structured symptom questioning, emergency red-flag detection, and automated clinical report generation.
+- Combined machine learning and generative AI techniques to support safe, evidence-based healthcare assistance.
+
+### 3. HR Data Analytics Dashboard
+
+**Power BI | SQL | Excel | DAX**
+
+- Developed an interactive HR analytics dashboard to analyze employee attrition, workforce demographics, and performance trends.
+- Used SQL to extract, transform, and analyze employee data for meaningful workforce insights.
+- Created interactive Power BI visualizations and KPI reports to monitor employee distribution, attrition rates, and workforce metrics.
+- Delivered data-driven insights to support workforce planning, HR reporting, and business decision-making.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages:** Java, Python, C, C++
+
+**Java & Backend Development:** Core Java, OOP, Collections, JDBC, Hibernate, Spring Boot, Spring Data JPA, REST APIs
+
+**Databases:** MySQL, Oracle SQL, PL/SQL, PostgreSQL
+
+**Web Technologies:** HTML, CSS, JavaScript
+
+**Data Analytics:** SQL, Power BI, DAX, Advanced Excel, Pandas, NumPy
+
+**AI & Machine Learning:** Scikit-learn, TensorFlow, Keras, CNN, NLP, RAG, FAISS
+
+**Tools & Platforms:** Git, GitHub, Eclipse, VS Code, MySQL Workbench, Postman, Maven
+
+---
+
+## 🎯 Currently
+
+- Strengthening my expertise in Java Full Stack and Backend Development.
+- Practicing SQL, Oracle SQL, and PL/SQL.
+- Exploring real-world applications of AI, Machine Learning, and Generative AI.
+- Actively seeking opportunities in **Java Development, Backend Development, Data Analytics, and AIML**.
+
+---
+
+## 📫 Let's Connect
+
+- **LinkedIn:** [Sonal Desai](https://www.linkedin.com/in/sonal-desai-b80759289)
+- **Email:** [desaisonal2310@gmail.com](mailto:desaisonal2310@gmail.com)
+- **GitHub:** [sonaldesai23](https://github.com/sonaldesai23)
+
+*Building, learning, and growing through technology.* 🚀
